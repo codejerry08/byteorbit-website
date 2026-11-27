@@ -4,46 +4,77 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>News | ByteOrbit</title>
-<link rel="icon" href="logo.svg" type="image/svg+xml">
+<meta name="description" content="News and progress updates from the ByteOrbit student team at TU Chemnitz.">
+<meta name="theme-color" content="#7c3aed">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
+<!-- Apply a saved theme before the page paints, so there is no flash -->
+<script>document.documentElement.classList.add("js");try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script src="main.js" defer></script>
 </head>
 <body>
 
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Disclaimer: this is not a real company -->
 <div class="disclaimer" role="note">This website does not belong to a real company. It is a Planspiel Web Engineering project at University of Technology Chemnitz.</div>
 
+<!-- Header and navigation -->
 <header class="site-header">
 <div class="wrap">
-<a class="brand" href="index.html">ByteOrbit</a>
-<nav class="nav" aria-label="Main">
+<a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true"></span><span class="brand-word" aria-hidden="true"></span><span class="visually-hidden">ByteOrbit</span></a>
+<div class="header-actions">
+<nav class="nav" id="site-nav" aria-label="Main">
 <a href="index.html">Home</a>
-<!-- <a href="index.html#values">Values</a> -->
-<!-- <a href="index.html#team">Team</a> -->
+<a href="index.html#values">Values</a>
+<a href="index.html#team">Team</a>
+<a href="product.html">Product</a>
 <a href="news.html" aria-current="page">News</a>
-<!-- <a href="index.html#contact">Contact</a> -->
+<a href="index.html#contact">Contact</a>
 </nav>
+<button class="icon-btn theme-toggle" type="button" aria-label="Toggle dark mode">
+<svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+<svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+<button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+<svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+<svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+</button>
+</div>
 </div>
 </header>
 
-<main>
+<main id="main">
 <div class="page-head">
 <div class="wrap">
 <p class="eyebrow">News</p>
 <h1>Latest from ByteOrbit</h1>
-<p class="sub" style="margin-bottom:0">Short updates on our team and our progress. Newest first.</p>
+<p class="sub">Short updates on our team and our progress. Newest first.</p>
 </div>
 </div>
 
-<section style="padding-top:32px">
+<section class="page-body">
 <div class="wrap">
+<div class="filters js-only" role="group" aria-label="Filter news">
+<button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+<button type="button" class="chip" data-filter="pitch" aria-pressed="false">Pitches</button>
+<button type="button" class="chip" data-filter="milestone" aria-pressed="false">Milestones</button>
+<button type="button" class="chip" data-filter="team" aria-pressed="false">Team</button>
+<span class="filter-count" aria-live="polite"></span>
+</div>
 <ul class="news-list">
-<li class="news-item"><time datetime="2026-11-04">4 Nov 2026</time><div><h3>Pitch 1</h3><p>We expect to introduce our company and team in our first pitch.</p></div></li>
-<li class="news-item"><time datetime="2026-10-30">29 Oct 2026</time><div><h3>Name and logo chosen</h3><p>The team decided on the name ByteOrbit and published its first website link.</p></div></li>
-<li class="news-item"><time datetime="2026-10-20">20 Oct 2026</time><div><h3>Team formed</h3><p>Nine students joined forces for the Planspiel Web Engineering.</p></div></li>
+<li class="news-item reveal is-latest" data-category="pitch"><div class="news-meta"><time datetime="2026-11-26">26 Nov 2026</time><span class="ago" data-date="2026-11-26"></span></div><div><div class="news-tags"><span class="tag tag-pitch">Pitch</span><span class="badge-new">Latest</span></div><h3>Second pitch</h3><p>We gave our second pitch and presented our progress on Agent Visualization since receiving the topic.</p></div></li>
+<li class="news-item reveal" data-category="milestone"><div class="news-meta"><time datetime="2026-11-09">9 Nov 2026</time><span class="ago" data-date="2026-11-09"></span></div><div><div class="news-tags"><span class="tag tag-milestone">Milestone</span></div><h3>Project topic received: Agent Visualization</h3><p>Our topic is Agent Visualization for a self-learning coding platform. Teams of AI agents review and assess learners’ code, and course advisors need to follow, inspect and understand their work and decisions. We started preparing right away.</p></div></li>
+<li class="news-item reveal" data-category="pitch"><div class="news-meta"><time datetime="2026-11-04">4 Nov 2026</time><span class="ago" data-date="2026-11-04"></span></div><div><div class="news-tags"><span class="tag tag-pitch">Pitch</span></div><h3>First pitch</h3><p>We introduced our company and team in our first pitch.</p></div></li>
+<li class="news-item reveal" data-category="milestone"><div class="news-meta"><time datetime="2026-10-29">29 Oct 2026</time><span class="ago" data-date="2026-10-29"></span></div><div><div class="news-tags"><span class="tag tag-milestone">Milestone</span></div><h3>Name and logo chosen</h3><p>The team decided on the name ByteOrbit and published its first website link.</p></div></li>
+<li class="news-item reveal" data-category="team"><div class="news-meta"><time datetime="2026-10-20">20 Oct 2026</time><span class="ago" data-date="2026-10-20"></span></div><div><div class="news-tags"><span class="tag tag-team">Team</span></div><h3>Team formed</h3><p>Nine students joined forces for the Planspiel Web Engineering.</p></div></li>
 </ul>
 </div>
 </section>
 </main>
 
+<!-- Footer -->
 <footer class="site-footer">
 <div class="wrap">
 <span>ByteOrbit, a university project at TU Chemnitz</span>

@@ -4,42 +4,97 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Imprint | ByteOrbit</title>
-<link rel="icon" href="logo.svg" type="image/svg+xml">
+<meta name="description" content="Imprint (legal notice) of ByteOrbit, a student project in the Planspiel Web Engineering at TU Chemnitz.">
+<meta name="theme-color" content="#7c3aed">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
+<!-- Apply a saved theme before the page paints, so there is no flash -->
+<script>document.documentElement.classList.add("js");try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script src="main.js" defer></script>
 </head>
 <body>
 
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Disclaimer: this is not a real company -->
 <div class="disclaimer" role="note">This website does not belong to a real company. It is a Planspiel Web Engineering project at University of Technology Chemnitz.</div>
 
+<!-- Header and navigation -->
 <header class="site-header">
 <div class="wrap">
-<a class="brand" href="index.html">ByteOrbit</a>
-<nav class="nav" aria-label="Main">
+<a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true"></span><span class="brand-word" aria-hidden="true"></span><span class="visually-hidden">ByteOrbit</span></a>
+<div class="header-actions">
+<nav class="nav" id="site-nav" aria-label="Main">
 <a href="index.html">Home</a>
-<!-- <a href="index.html#values">Values</a> -->
-<!-- <a href="index.html#team">Team</a> -->
+<a href="index.html#values">Values</a>
+<a href="index.html#team">Team</a>
+<a href="product.html">Product</a>
 <a href="news.html">News</a>
-<!-- <a href="index.html#contact">Contact</a> -->
+<a href="index.html#contact">Contact</a>
 </nav>
+<button class="icon-btn theme-toggle" type="button" aria-label="Toggle dark mode">
+<svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+<svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+<button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+<svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+<svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+</button>
+</div>
 </div>
 </header>
 
-<main>
+<main id="main">
 <div class="page-head">
-<div class="wrap"><h1>Imprint</h1></div>
+<div class="wrap">
+<p class="eyebrow">Legal notice</p>
+<h1>Imprint</h1>
+<p class="sub">Who is responsible for this website and how to reach us.</p>
 </div>
-<section style="padding-top:16px">
+</div>
+
+<section class="page-body">
 <div class="wrap prose">
-    <p>This page is currently being written. It will be available soon.</p>
+
+<div class="notice" role="note">
+<div><strong>Not a real company</strong>
+<p>This website does not belong to a real company. It is a Planspiel Web Engineering project at University of Technology Chemnitz.</p></div>
+</div>
+
+<h2>Website operator</h2>
+<p>ByteOrbit is a fictional company created by a team of nine students for the Planspiel Web Engineering at Chemnitz University of Technology (TU Chemnitz). ByteOrbit is not a registered business, does not sell products or services and has no commercial register entry or VAT ID.</p>
+
+<h2>Contact person</h2>
+<dl class="contact-card">
+<dt>Name</dt><dd><mark class="todo">Saad Siddiqui</mark></dd>
+<dt>Email</dt><dd><mark class="todo">saad.siddiqui@s2024.tu-chemnitz.de</mark></dd>
+<dt>Team</dt><dd>ByteOrbit, Planspiel Web Engineering, TU Chemnitz</dd>
+</dl>
+
+<h2>Responsible for the content</h2>
+<p><mark class="todo">Saad Siddiqui</mark>, contact details as above.</p>
+
+<h2>Liability for content</h2>
+<p>We create the content of this website with care. As this is a student project, we cannot guarantee that all information is complete, correct and up to date. If you notice a mistake, please let us know and we will fix it.</p>
+
+<h2>Liability for links</h2>
+<p>If this website links to external websites, their operators are solely responsible for their content. We checked linked pages when we added the links. If we learn that a linked page contains unlawful content, we will remove the link.</p>
+
+<h2>Copyright</h2>
+<p>The texts, design, code and the ByteOrbit logo on this website were created by the ByteOrbit team. Please ask us before reusing them.</p>
+
+<p class="updated">Last updated: 27 November 2026</p>
 </div>
 </section>
 </main>
 
+<!-- Footer -->
 <footer class="site-footer">
 <div class="wrap">
 <span>ByteOrbit, a university project at TU Chemnitz</span>
 <nav aria-label="Legal">
-<a href="imprint.html">Imprint</a>
+<a href="imprint.html" aria-current="page">Imprint</a>
 <a href="privacy.html">Privacy</a>
 </nav>
 </div>

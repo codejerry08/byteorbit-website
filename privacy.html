@@ -3,45 +3,158 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy | ByteOrbit</title>
-<link rel="icon" href="logo.svg" type="image/svg+xml">
+<title>Privacy policy | ByteOrbit</title>
+<meta name="description" content="Privacy policy of ByteOrbit: no cookies, no tracking, no external services.">
+<meta name="theme-color" content="#7c3aed">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
+<!-- Apply a saved theme before the page paints, so there is no flash -->
+<script>document.documentElement.classList.add("js");try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script src="main.js" defer></script>
 </head>
 <body>
 
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Disclaimer: this is not a real company -->
 <div class="disclaimer" role="note">This website does not belong to a real company. It is a Planspiel Web Engineering project at University of Technology Chemnitz.</div>
 
+<!-- Header and navigation -->
 <header class="site-header">
 <div class="wrap">
-<a class="brand" href="index.html">ByteOrbit</a>
-<nav class="nav" aria-label="Main">
+<a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true"></span><span class="brand-word" aria-hidden="true"></span><span class="visually-hidden">ByteOrbit</span></a>
+<div class="header-actions">
+<nav class="nav" id="site-nav" aria-label="Main">
 <a href="index.html">Home</a>
-<!-- <a href="index.html#values">Values</a> -->
-<!-- <a href="index.html#team">Team</a> -->
+<a href="index.html#values">Values</a>
+<a href="index.html#team">Team</a>
+<a href="product.html">Product</a>
 <a href="news.html">News</a>
-<!-- <a href="index.html#contact">Contact</a> -->
+<a href="index.html#contact">Contact</a>
 </nav>
+<button class="icon-btn theme-toggle" type="button" aria-label="Toggle dark mode">
+<svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+<svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+<button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+<svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+<svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+</button>
+</div>
 </div>
 </header>
 
-<main>
+<main id="main">
 <div class="page-head">
-<div class="wrap"><h1>Privacy policy</h1></div>
+<div class="wrap">
+<p class="eyebrow">Privacy</p>
+<h1>Privacy policy</h1>
+<p class="sub">In short: no cookies, no tracking, no analytics and no external services. Here is exactly what happens when you visit this website.</p>
 </div>
-<section style="padding-top:16px">
+</div>
+
+<section class="page-body">
 <div class="wrap prose">
-<p>This page is currently being written. It will be available soon.</p>
-<p>This website does not use cookies, tracking or external services.</p>
+
+<div class="notice" role="note">
+<div><strong>Not a real company</strong>
+<p>This website does not belong to a real company. It is a Planspiel Web Engineering project at University of Technology Chemnitz.</p></div>
+</div>
+
+<ul class="toc" aria-label="On this page">
+<li><a href="#controller">Controller</a></li>
+<li><a href="#overview">Overview</a></li>
+<li><a href="#hosting">Hosting and log files</a></li>
+<li><a href="#email">Contact by email</a></li>
+<li><a href="#storage">Theme setting</a></li>
+<li><a href="#javascript">JavaScript</a></li>
+<li><a href="#rights">Your rights</a></li>
+</ul>
+
+<h2 id="controller">1. Controller</h2>
+<p>The controller responsible for processing personal data on this website under the General Data Protection Regulation (GDPR) is:</p>
+<dl class="contact-card">
+<dt>Name</dt><dd><mark class="todo">Saad Siddiqui</mark></dd>
+<dt>Email</dt><dd><mark class="todo">saad.siddiqui@s2024.tu-chemnitz.de</mark></dd>
+<dt>Team</dt><dd>ByteOrbit, Planspiel Web Engineering, TU Chemnitz</dd>
+</dl>
+
+<h2 id="overview">2. Overview</h2>
+<p>We designed this website to collect as little data as possible. It does <strong>not</strong> use:</p>
+<ul>
+<li>cookies,</li>
+<li>analytics, tracking or advertising tools,</li>
+<li>external fonts, icon sets or content delivery networks,</li>
+<li>third-party JavaScript libraries,</li>
+<li>social media plugins, embedded videos or maps,</li>
+<li>contact forms or newsletter sign-ups.</li>
+</ul>
+<p>All files (pages, styles, script and images) are loaded from our own web server. The only personal data processed is described below.</p>
+
+<h2 id="hosting">3. Hosting and server log files</h2>
+<p>This website is hosted by Vercel Inc., 440 N Barranca Avenue #4133, Covina, CA 91723, USA (“Vercel”), on its free Hobby plan. When you open a page, your browser automatically sends technical information to the server, which the hosting provider may store in log files:</p>
+<ul>
+<li>your IP address,</li>
+<li>date and time of the request,</li>
+<li>the page or file requested,</li>
+<li>the website you came from (referrer),</li>
+<li>browser type, version and operating system.</li>
+</ul>
+<p><strong>Purpose:</strong> delivering the website to you and keeping the server secure and stable (for example, detecting attacks).<br>
+<strong>Legal basis:</strong> Art. 6(1)(f) GDPR. Our legitimate interest is the secure and reliable operation of the website.<br>
+<strong>Storage period:</strong> request logs in our Vercel dashboard are kept for 1 hour and then deleted automatically. Vercel may also keep this data for its own purposes, such as security and preventing abuse. You can read about that in <a href="https://vercel.com/legal/privacy-policy">Vercel’s privacy notice</a>.<br>
+<strong>Recipients and transfer outside the EU:</strong> Vercel processes this data on our behalf under its <a href="https://vercel.com/legal/dpa">Data Processing Addendum</a>. Vercel is based in the USA, and its global network may also serve the website from servers outside the EU. Vercel is certified under the EU–U.S. Data Privacy Framework, so transfers to the USA are based on the EU adequacy decision (Art. 45 GDPR). Vercel’s Data Processing Addendum also includes the EU Standard Contractual Clauses (Art. 46 GDPR).</p>
+<p>We do not combine this data with other data and do not use it to identify you.</p>
+
+<h2 id="email">4. Contact by email</h2>
+<p>If you write to us by email, we process your email address, your name (if you give it) and the content of your message, only to answer your request.</p>
+<p><strong>Legal basis:</strong> Art. 6(1)(f) GDPR (our legitimate interest in answering enquiries), or Art. 6(1)(b) GDPR if your message relates to a contract.<br>
+<strong>Storage period:</strong> we delete your messages once your request has been dealt with, at the latest when the Planspiel project ends, unless you ask us to delete them earlier.</p>
+
+<h2 id="storage">5. Theme setting (local storage)</h2>
+<p>If you click the light/dark mode button, your choice (“light” or “dark”) is saved in your browser’s local storage under the name <code>theme</code>, so the website remembers it on your next visit. This value stays on your device and is never sent to us or anyone else. Nothing is stored if you do not use the button.</p>
+<p><strong>Legal basis:</strong> § 25(2) No. 2 TDDDG. Storing the setting is strictly necessary to provide the function you explicitly asked for. You can delete it at any time by clearing your browser’s site data for this website.</p>
+
+<h2 id="javascript">6. JavaScript</h2>
+<p>This website uses one small script that we wrote ourselves (<code>main.js</code>). It runs only in your browser and powers the mobile menu, the theme button, scroll animations and navigation highlighting. It does not collect or send any data. The website works without JavaScript.</p>
+
+<h2 id="rights">7. Your rights</h2>
+<p>Under the GDPR you have the right to:</p>
+<ul>
+<li>access the personal data we hold about you (Art. 15),</li>
+<li>have incorrect data corrected (Art. 16),</li>
+<li>have your data deleted (Art. 17),</li>
+<li>restrict processing (Art. 18),</li>
+<li>receive your data in a portable format (Art. 20),</li>
+<li>object to processing based on Art. 6(1)(f) GDPR (Art. 21).</li>
+</ul>
+<p>To use these rights, email the controller named above.</p>
+<p>You also have the right to lodge a complaint with a data protection supervisory authority (Art. 77 GDPR). The authority responsible for Saxony is:</p>
+<p>Sächsische Datenschutz- und Transparenzbeauftragte<br>
+Maternistraße 17, 01067 Dresden, Germany<br>
+Postal address: Postfach 11 01 32, 01330 Dresden<br>
+Email: <a href="mailto:post@sdtb.sachsen.de">post@sdtb.sachsen.de</a><br>
+Website: <a href="https://www.datenschutz.sachsen.de">www.datenschutz.sachsen.de</a></p>
+
+<h2>8. No automated decisions</h2>
+<p>We do not use automated decision-making or profiling.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>We update this policy when the website changes, for example if we add new features or services.</p>
+
+<p class="updated">Last updated: 27 November 2026</p>
 </div>
 </section>
 </main>
 
+<!-- Footer -->
 <footer class="site-footer">
 <div class="wrap">
 <span>ByteOrbit, a university project at TU Chemnitz</span>
 <nav aria-label="Legal">
 <a href="imprint.html">Imprint</a>
-<a href="privacy.html">Privacy</a>
+<a href="privacy.html" aria-current="page">Privacy</a>
 </nav>
 </div>
 </footer>
